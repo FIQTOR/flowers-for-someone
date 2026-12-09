@@ -133,3 +133,5 @@ Released under the [MIT License](LICENSE) — free to use, modify and share.
 Made with ❤️ and a little CSS magic by [FIQTOR](https://github.com/FIQTOR)
 
 </div>
+
+- **Saweria:** https://saweria.co/fiqtor
