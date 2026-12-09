@@ -63,6 +63,12 @@ Then open <http://localhost:8000> and click **Open**.
 
 > 💡 A local server is recommended over opening `index.html` directly, so the SCSS/CSS and relative asset paths resolve cleanly.
 
+## 🌐 Deploy / Public Access
+
+Want to share it with someone via a public link? Watch the step-by-step tutorial on TikTok:
+
+👉 **[How to make it publicly accessible (TikTok Tutorial)](https://www.tiktok.com/@fiqtor/video/7458630692172320005)**
+
 ## 📁 Project structure
 
 ```
