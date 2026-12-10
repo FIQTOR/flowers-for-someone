@@ -116,12 +116,10 @@ Contributions, ideas and forks are welcome! Please open an issue (bug/feature) o
 
 ## ☕ Support this project
 
-If this template helped you make someone smile, you can buy me a coffee — it keeps the flowers blooming 🌸
+If this template helped you make someone smile, your support keeps the flowers blooming 🌸
 
 <div align="center">
 
-<a href="https://www.buymeacoffee.com/fiqtor" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="200" /></a>
-&nbsp;&nbsp;
 <a href="https://saweria.co/fiqtor" target="_blank"><img src="https://img.shields.io/badge/Saweria-Support_Developer-FAAD14?style=for-the-badge&logo=ko-fi&logoColor=black" alt="Saweria" height="45" /></a>
 
 </div>
