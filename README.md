@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌸 Flowers for Someone
+# Flowers for Someone
 
 **A charming, animated web experience for gifting flowers to someone you love.**
 
@@ -21,20 +21,20 @@ Pure HTML, CSS & JavaScript — no frameworks, no build step.
 
 ---
 
-## ✨ What is this?
+## What is this?
 
 **Flowers for Someone** is a tiny, self-contained website you can send to someone special. It opens on a quiet, starry night scene with a single glowing button. One click reveals a bouquet built entirely from CSS — petals, stems, leaves and lights — while a message types itself out letter by letter.
 
 No backend. No dependencies. No build tools. Just open it and it works.
 
-## 🎬 How it works
+## How it works
 
 | Step | Page | What happens |
 | :--: | :--- | :----------- |
 | 1 | `index.html` | Starry night background, glowing **"I Have Something"** title with staggered fade-in, and an **Open** button. |
 | 2 | `flower.html` | A bouquet animates into bloom (pure CSS `@keyframes`), then **"I LOVE U"** types out one character at a time. |
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -47,7 +47,7 @@ No backend. No dependencies. No build tools. Just open it and it works.
 - **CSS3 / SCSS** — all animation, gradients and the flower itself
 - **JavaScript** — the title/typing effects (`js/index.js`, `js/main.js`)
 
-## 🚀 Run locally
+## Run locally
 
 ```bash
 # 1. Clone
@@ -61,15 +61,15 @@ npx serve .
 
 Then open <http://localhost:8000> and click **Open**.
 
-> 💡 A local server is recommended over opening `index.html` directly, so the SCSS/CSS and relative asset paths resolve cleanly.
+> A local server is recommended over opening `index.html` directly, so the SCSS/CSS and relative asset paths resolve cleanly.
 
-## 🌐 Deploy / Public Access
+## Deploy / Public Access
 
 Want to share it with someone via a public link? Watch the step-by-step tutorial on TikTok:
 
-👉 **[How to make it publicly accessible (TikTok Tutorial)](https://www.tiktok.com/@fiqtor/video/7458630692172320005)**
+ **[How to make it publicly accessible (TikTok Tutorial)](https://www.tiktok.com/@fiqtor/video/7458630692172320005)**
 
-## 📁 Project structure
+## Project structure
 
 ```
 flowers-for-someone/
@@ -88,7 +88,7 @@ flowers-for-someone/
 └── docs/                 # README screenshots
 ```
 
-## 🎨 Customize it
+## Customize it
 
 Want to make it yours? A few one-line tweaks:
 
@@ -99,13 +99,13 @@ Want to make it yours? A few one-line tweaks:
 | Typing speed | `js/main.js` | the `setTimeout(..., 300)` delay |
 | Colors | `scss/style.scss` | recompile to `css/style.css` |
 
-## 💬 Have a message to send?
+## Have a message to send?
 
-This repo gets a lot of love letters 🙂 — and that's wonderful! To keep the issue tracker focused on bugs and features, **personal messages and customisation requests go to [Discussions](https://github.com/FIQTOR/flowers-for-someone/discussions)**.
+This repo gets a lot of love letters — and that's wonderful! To keep the issue tracker focused on bugs and features, **personal messages and customisation requests go to [Discussions](https://github.com/FIQTOR/flowers-for-someone/discussions)**.
 
-Issue tracker = 🐛 bugs & ✨ feature requests only.
+Issue tracker = bugs & feature requests only.
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, ideas and forks are welcome! Please open an issue (bug/feature) or submit a pull request.
 
@@ -114,9 +114,9 @@ Contributions, ideas and forks are welcome! Please open an issue (bug/feature) o
 3. Commit your changes (`git commit -m 'feat: add amazing idea'`)
 4. Push and open a Pull Request
 
-## ☕ Support this project
+## Support this project
 
-If this template helped you make someone smile, your support keeps the flowers blooming 🌸
+If this template helped you make someone smile, your support keeps the flowers blooming 
 
 <div align="center">
 
@@ -124,12 +124,12 @@ If this template helped you make someone smile, your support keeps the flowers b
 
 </div>
 
-## 📄 License
+## License
 
 Released under the [MIT License](LICENSE) — free to use, modify and share.
 
 <div align="center">
 
-Made with ❤️ and a little CSS magic by [FIQTOR](https://github.com/FIQTOR)
+Made with and a little CSS magic by [FIQTOR](https://github.com/FIQTOR)
 
 </div>
